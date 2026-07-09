@@ -166,3 +166,50 @@ h1, h2, h3 {
   
   .footer-content { flex-direction: column; text-align: center; }
 }
+
+/* ==========================================================================
+   AGREGADOS NUEVOS PARA LA CARTA COMPLETA Y BANNER DE COOKIES
+   ========================================================================== */
+
+.bg-light { background-color: var(--light-bg); }
+.text-center { text-align: center; }
+
+/* Cabecera Carta */
+.carta-header { padding: 160px 0 40px 0; background: var(--white); border-bottom: 1px solid #f2ece4; }
+.carta-header h1 { font-size: 46px; margin-top: 10px; }
+
+/* Contenedor de la carta */
+.menu-page-container { max-width: 800px; padding: 60px 20px; }
+.menu-category-block { background: var(--white); padding: 40px; border-radius: var(--border-radius); border: 1px solid #f2ece4; box-shadow: var(--shadow); margin-bottom: 40px; }
+
+.category-title { font-size: 28px; margin-bottom: 5px; color: var(--dark-color); border-bottom: 2px solid var(--light-bg); padding-bottom: 10px; }
+.category-subtitle { color: var(--text-muted); font-size: 14px; margin-bottom: 30px; }
+
+/* Filas de la carta completa */
+.menu-list-items { display: flex; flex-direction: column; gap: 25px; }
+.menu-list-item { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding-bottom: 20px; border-bottom: 1px dashed #f2ece4; }
+.menu-list-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+.item-details h3 { font-family: var(--font-main); font-size: 18px; color: var(--dark-color); font-weight: 600; display: flex; align-items: center; gap: 10px; }
+.item-details p { font-size: 14px; color: var(--text-muted); margin-top: 4px; }
+.item-price { font-weight: 700; color: var(--primary-color); font-size: 17px; white-space: nowrap; }
+
+/* Estilos de Enlaces Legales en Footer */
+.footer-legal-links { margin-top: 10px; }
+.footer-legal-links a { color: #c4b6ae; text-decoration: none; font-size: 13px; margin: 0 8px; transition: var(--transition); }
+.footer-legal-links a:hover { color: var(--primary-color); }
+
+/* Banner de cookies */
+.cookie-banner { position: fixed; bottom: -100px; left: 20px; right: 20px; background: var(--dark-color); color: var(--white); padding: 15px 25px; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); z-index: 10000; transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); max-width: var(--max-width); margin: 0 auto; }
+.cookie-banner.show { transform: translateY(-130px); } /* Sube a la pantalla */
+.cookie-content { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.cookie-content p { font-size: 13px; line-height: 1.5; color: #c4b6ae; }
+.cookie-content a { color: var(--primary-color); text-decoration: underline; }
+
+/* Adaptación móvil para la carta y cookies */
+@media (max-width: 768px) {
+  .menu-category-block { padding: 25px; }
+  .category-title { font-size: 24px; }
+  .cookie-content { flex-direction: column; text-align: center; gap: 12px; }
+  .cookie-banner.show { transform: translateY(-40px); }
+}
